@@ -2,6 +2,8 @@
 
 English · [Français](README.fr.md) · [العربية](README.ar.md)
 
+![XCloud DZ cover](cover.jpg)
+
 Unofficial **Xbox Cloud Gaming** client for the **Xbox 360**, with a UI inspired by
 Xbox Series X|S.
 

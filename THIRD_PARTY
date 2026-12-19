@@ -1,0 +1,74 @@
+# Third-party notices — XCloud DZ (xCloud XEX)
+
+XCloud DZ is an unofficial client, not affiliated with Microsoft. This file lists the
+third-party components and licences used by the project. The app itself is distributed under
+GPL-3.0 (see About screen).
+
+## Inter (fonts)
+
+- Files: `assets/fonts/Inter-Regular.ttf`, `assets/fonts/Inter-Bold.ttf`,
+  `assets/fonts/OFL.txt`. Baked into the UI atlas in `src/ui_fonts.h` by `tools/build_fonts.py`.
+- Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter).
+- Licence: SIL Open Font License, Version 1.1 (full text in `assets/fonts/OFL.txt`).
+
+## Noto Sans Arabic (fonts)
+
+- Files: `assets/fonts/NotoSansArabic-Regular.ttf`, `assets/fonts/NotoSansArabic-Bold.ttf`,
+  `assets/fonts/OFL-NotoSansArabic.txt`. Baked into the same UI atlas for the Arabic UI.
+- Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic).
+- Licence: SIL Open Font License, Version 1.1 (full text in `assets/fonts/OFL-NotoSansArabic.txt`).
+- The two static instances were derived from the Google Fonts variable font with
+  `fontTools.varLib.instancer` (weight 400 and 700, width 100) so GDI can rasterize them;
+  no glyph was modified.
+
+## cJSON
+
+- Files: `src/login/cjson/` (JSON parser used for catalog/API responses).
+- Copyright (c) 2009-2017 Dave Gamble and cJSON contributors.
+- Licence: MIT (full text in `src/login/cjson/LICENSE`).
+
+## QR code encoder (`src/qr.cpp`, `src/qr.h`)
+
+- `src/qr.cpp` is this project's own C++ implementation of the QR code standard
+  (ISO/IEC 18004): data bits, Reed-Solomon error correction in blocks, fixed patterns,
+  codeword zigzag placement and mask selection with penalty scoring. It was written
+  **after the structure of Project Nayuki's QR Code generator reference library** (data
+  encoding, error-correction block table, mask penalty rules); no Nayuki source file is
+  included in this repository, but the algorithm follows that MIT-licensed reference.
+- Reference: Project Nayuki, "QR Code generator library" —
+  https://www.nayuki.io/page/qr-code-generator-library
+- Licence of the reference: MIT License.
+
+```
+Copyright (c) Project Nayuki. (MIT License)
+https://www.nayuki.io/page/qr-code-generator-library
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+## Host-only test tools (not shipped in the XEX)
+
+- `tools/ui_host/preview_render.py` is verified with Python 3.11, Pillow (HPND licence) and
+  `opencv-python-headless` (Apache-2.0; OpenCV BSD-3-Clause) for the QR decode test. These
+  run on the PC only; none of their code or binaries is linked into `default.xex`.
+
+## Not included
+
+- No Xbox / Microsoft logos, marks, SDK files, game images or token files are part of this
+  repository. Game art is fetched at runtime by the console from
+  `store-images.s-microsoft.com` only.

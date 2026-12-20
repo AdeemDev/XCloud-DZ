@@ -12,7 +12,7 @@ Xbox Series X|S.
 
 | | |
 |---|---|
-| Version | 2026-12-19 |
+| Version | v1.1 - 2026-12-20 |
 | Title ID | `0x5843445A` |
 | Platform | Xbox 360 (XEX) on a console that runs unsigned XEX (RGH/JTAG) or a devkit |
 | Languages | English, Français, العربية (RTL) |
@@ -49,7 +49,9 @@ Xbox Series X|S.
 - **Streaming**: bitrate Auto / 1-10 Mbps, 30 or 60 fps, 720p or 1080p request, decoder
   threads, deblocking, connection test, server region.
 - **Network & Servers**: region list with measured TCP latency and a "measure again"
-  action.
+  action, plus **Custom region**: type a region code (`weu`, `brs`, `fra`...) or a full
+  `*.core.gssv-play-prod.xboxlive.com` host, with or without signing in. It is saved and
+  applied at the next sign-in.
 - **Controls**: remap A/B/X/Y (applied to menus and games), reset the layout.
 - **Display**: hero background (Hero art / Screenshots / Solid colour), reduce motion,
   Stats HUD, theme (Xbox green / Midnight / High contrast), screen margin 0-8 % for TVs
@@ -84,6 +86,18 @@ Xbox Series X|S.
   set a sign-in PIN; only a salt and a verifier are stored. The PIN is never written.
 - No telemetry, no updater, no proxy. Diagnostics are written locally only when you ask.
 - The region list comes from Microsoft's sign-in response for your own account.
+
+## Troubleshooting
+
+- **Sign-in card says the account has no Xbox profile**: that Microsoft account was never
+  used on Xbox. Open `xbox.com` on a phone or PC, sign in with it and create a Gamertag,
+  then press **A** again (or **Y** for another account).
+- **The picture is garbled or freezes in a heavy scene**: the stream lost pictures and the
+  app holds the last good one until a clean keyframe arrives; it recovers by itself. A
+  lower bitrate (Settings > Streaming) or a nearer region helps on a weak connection.
+- **A custom region shows no games**: that region may be unreachable. Set Region back to
+  Auto in Settings > Network & Servers (the catalog falls back to the announced region,
+  the session uses the chosen one).
 
 ## Limitations
 

@@ -10,7 +10,7 @@ inspirée de la Xbox Series X|S.
 
 | | |
 |---|---|
-| Version | 2026-12-19 |
+| Version | v1.1 - 2026-12-20 |
 | Title ID | `0x5843445A` |
 | Plateforme | Xbox 360 (XEX) sur console acceptant les XEX non signés (RGH/JTAG) ou devkit |
 | Langues | English, Français, العربية (RTL) |
@@ -49,7 +49,9 @@ inspirée de la Xbox Series X|S.
 - **Streaming** : débit Auto / 1-10 Mbps, 30 ou 60 fps, demande 720p ou 1080p, threads du
   décodeur, deblocking, test de connexion, région du serveur.
 - **Réseau et serveurs** : liste des régions avec latence TCP mesurée et « mesurer à
-  nouveau ».
+  nouveau », plus **Région personnalisée** : saisissez un code de région (`weu`, `brs`,
+  `fra`...) ou un hôte complet `*.core.gssv-play-prod.xboxlive.com`, avec ou sans
+  connexion. Enregistrée et appliquée à la prochaine connexion.
 - **Contrôles** : remapper A/B/X/Y (menus et jeux), réinitialiser la disposition.
 - **Affichage** : fond hero (illustration / captures / couleur unie), réduire les
   animations, HUD de stats, thème (Xbox vert / Midnight / contraste élevé), marge d'écran
@@ -85,6 +87,20 @@ inspirée de la Xbox Series X|S.
   est défini ; seul un sel et un vérificateur sont stockés. Le PIN n'est jamais écrit.
 - Aucune télémétrie, mise à jour automatique ou proxy. Les diagnostics restent locaux.
 - La liste des régions vient de la réponse de Microsoft pour votre propre compte.
+
+## Dépannage
+
+- **La carte de connexion dit que le compte n'a pas de profil Xbox** : ce compte Microsoft
+  n'a jamais servi sur Xbox. Ouvrez `xbox.com` sur un téléphone ou un PC, connectez-vous
+  avec ce compte et créez un Gamertag, puis appuyez sur **A** (ou **Y** pour un autre
+  compte).
+- **L'image est brouillée ou se fige dans une scène lourde** : le flux a perdu des images
+  et l'application garde la dernière bonne image jusqu'à une keyframe propre ; elle se
+  rétablit seule. Un débit plus bas (Paramètres > Streaming) ou une région plus proche
+  aide sur une connexion faible.
+- **Une région personnalisée n'affiche aucun jeu** : elle est peut-être injoignable.
+  Remettez Région sur Auto dans Paramètres > Réseau et serveurs (le catalogue revient à la
+  région annoncée, la session utilise celle choisie).
 
 ## Limites
 

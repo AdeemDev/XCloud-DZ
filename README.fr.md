@@ -10,7 +10,7 @@ inspirée de la Xbox Series X|S.
 
 | | |
 |---|---|
-| Version | v1.1 - 2026-12-20 |
+| Version | v1.2 - 2026-12-21 |
 | Title ID | `0x5843445A` |
 | Plateforme | Xbox 360 (XEX) sur console acceptant les XEX non signés (RGH/JTAG) ou devkit |
 | Langues | English, Français, العربية (RTL) |

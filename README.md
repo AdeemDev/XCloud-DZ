@@ -12,7 +12,7 @@ Xbox Series X|S.
 
 | | |
 |---|---|
-| Version | v1.1 - 2026-12-20 |
+| Version | v1.2 - 2026-12-21 |
 | Title ID | `0x5843445A` |
 | Platform | Xbox 360 (XEX) on a console that runs unsigned XEX (RGH/JTAG) or a devkit |
 | Languages | English, Français, العربية (RTL) |
